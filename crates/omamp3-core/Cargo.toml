@@ -1,0 +1,9 @@
+[package]
+name = "omamp3-core"
+version = "0.6.0"
+edition = "2021"
+description = "OMA-MP3 core logic (local folder scan, ID3 tags, playlists, queue, mpv/ffplay commands)"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

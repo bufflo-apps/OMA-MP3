@@ -1,0 +1,19 @@
+[package]
+name = "bufflosonic"
+version = "0.6.0"
+description = "OMA-MP3 - BuffloSonic 화면 + 내장 OpenSubsonic 서버·스캔 캐시·네이티브 재생 병합본"
+authors = ["Bufflo"]
+edition = "2021"
+
+[lib]
+name = "bufflosonic_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+omamp3-core = { path = "../crates/omamp3-core" }

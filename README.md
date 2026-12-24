@@ -1,5 +1,7 @@
 # OMA-MP3 v6 (v0.6.0) — 병합 복구
 
+![OMA-Mp3 screenshot](docs/screenshot.png)
+
 **v5 이하 빌드 금지.** v5는 BuffloSonic v21 복사본이라 그동안 고친 것이
 빠져 있었어요. v6은 Sonic 화면·기능 구조(4단: 플레이리스트/디렉토리·장르/
 재생목록/Queue+다음곡 10곡, 테마 8종 카페 카라멜 기본)는 그대로 두고,

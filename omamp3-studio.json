@@ -1,0 +1,51 @@
+{
+  "apps": [
+    {
+      "id": "omamp3",
+      "app_no": 20,
+      "name": "OMA-MP3",
+      "kind": "desktop",
+      "latest": "v12",
+      "zip_prefix": "omamp3",
+      "design": "로컬 전용 플레이어: 4단 화면(플레이리스트/디렉토리·장르/재생목록/Queue+다음곡 10곡, 테마 8종 카페 카라멜 기본), 서버 기능 전부 제거(서버는 OMA-Sonic 담당), 식별자 com.bufflo.omamp3·설정 ~/.config/omamp3로 정체성 분리, 옛 통합본 로컬 항목만 이어받기.",
+      "features": [
+        "로컬 전용: 내부서버·외부서버·LMS·VuIO/DLNA·내장 서버 없음 (서버는 OMA-Sonic)",
+        "정체성 분리: com.bufflo.omamp3, omamp3 실행 파일, ~/.config/omamp3 설정, omamp3 로그·캐시, omamp3-* localStorage",
+        "기존 데이터 이어받기: 옛 state-local-v20.json/state.json에서 폴더·플레이리스트·즐겨찾기·Queue·스마트/동적·볼륨·테마·재생기록만 복사 (원본 유지, 서버 설정·서버곡 참조 버림)",
+        "폴더 선택 zenity/kdialog/yad/qarma 현재 경로 + 직접 입력",
+        "스캔: 숨김/캐시 제외, 깊이 40, 중단, 진행 표시, 태그+곡길이 캐시, 30종 형식",
+        "재생: mpv 1순위/ffplay 2순위/HTML5 폴백",
+        "4단 화면: 플레이리스트/재생목록/Queue 같은 곡·순서, 다음곡 10곡, 표지, 즐겨찾기, 스마트/동적, 유사곡",
+        "m3u 내보내기·가져오기, CSV 내보내기, 로그 마스킹"
+      ],
+      "memo": "2026-12-24 Bufflo 지시로 OMA-Sonic과 분리: MP3는 로컬 전용, Sonic은 서버 전용. 옛 v10 다음이라 v11로 번호 맞춤. v10 이하 빌드 금지. Tauri 전체 빌드·PC 실행은 확인 전.",
+      "versions": [
+        {
+          "version": "v12",
+          "date": "2026-12-24",
+          "note": "deb 업데이트 수정: 옛 bufflomp3 패키지와 공존해 옛 앱이 실행될 수 있던 문제. deb Conflicts/Replaces 선언, mainBinaryName 고정, 정확한 버전 deb만 골라 원자적으로 교체 설치하는 build-deb.sh 추가."
+        },
+        {
+          "version": "v5",
+          "date": "2026-12-24",
+          "note": "BuffloSonic v21 화면·기능 그대로 복사, 접속 대상만 로컬 폴더로 변경. 내장 서버 코드는 그대로 포함."
+        },
+        {
+          "version": "v6",
+          "date": "2026-12-24",
+          "note": "병합 복구: 내장 서버·설정 가져오기·폴더 선택·스캔 캐시/중단·네이티브 재생·30종·m3u 되살림. Sonic 화면 유지."
+        },
+        {
+          "version": "v7",
+          "date": "2026-12-24",
+          "note": "로컬 전용 분리: 서버 기능 전부 제거, 식별자·설정·로그·캐시·localStorage를 omamp3 전용으로 분리, 옛 로컬 데이터 이어받기."
+        },
+        {
+          "version": "v11",
+          "date": "2026-12-24",
+          "note": "옛 v10 다음 버전으로 번호를 v11(v0.12.0)로 맞춤. 로컬 전용 분리 내용 그대로: 서버 기능 전부 제거, 식별자·설정·로그·캐시·localStorage omamp3 전용, 옛 로컬 데이터 이어받기."
+        }
+      ]
+    }
+  ]
+}
